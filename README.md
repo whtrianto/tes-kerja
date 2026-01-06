@@ -3,7 +3,7 @@
 Aplikasi Todo sederhana dengan backend NestJS dan frontend React.
 
 ## Screenshots
-https://github.com/whtrianto/tes-kerja/img/1.png
+https://github.com/whtrianto/tes-kerja/blob/main/img/1.png
 
 ## Teknologi
 
